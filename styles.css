@@ -1,0 +1,29 @@
+/* Keep the browser's default font, heading sizes, and spacing. */
+body {
+  color: black;
+  background-color: white;
+}
+
+img {
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 6px;
+}
+
+th {
+  font-weight: bold;
+}
